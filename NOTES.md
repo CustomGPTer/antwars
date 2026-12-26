@@ -1,9 +1,11 @@
-Ant Wars 1.0.0: the first release.
+Ant Wars 1.0.1: put right for people joining on an older phone.
 
-- **Turn-based battles on your TV.** Two to six teams of ants, with everyone's phone as their controller. Scan the code and play: no app to install, and iPhones work too. The TV remote and game controllers work everywhere.
-- **66 weapons and tools**, on islands that blow to bits, and computer teams at five levels.
-- **Eight worlds.** A new island every battle, 24 made by hand, codes to share, and islands you draw yourself.
-- **An 80-mission campaign** with eight bosses and 240 stars, a new mission every day, survival, rope races, target ranges and trick shots.
-- **Teams with character.** Hats, flags, gravestones and eight voices, with 36 awards to win.
-- **Eight languages.** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
-- No adverts, no account and nothing to buy. Needs Android TV, Google TV or Fire TV with Android 8 or later.
+- On phones with an older browser, the weapon tabs, headings and hints are laid out as they should be, and Draw only shows where there is room for it.
+
+It affected iPhones that stop at iOS 15, such as the 6s and 7, and Android browsers from before late 2022. Nothing changes on newer phones or on the TV.
+
+Everything saved on the TV stays when you update.
+
+Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
+
+Details and downloads: https://torusapps.com/antwars/
