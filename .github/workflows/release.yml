@@ -40,7 +40,7 @@ jobs:
             gh release upload "v${{ inputs.version }}" $files --clobber
             gh release edit "v${{ inputs.version }}" --notes-file NOTES.md
           else
-            gh release create "v${{ inputs.version }}" $files --target main --title "Ant Wars ${{ inputs.version }}" --notes-file NOTES.md $extra
+            gh release create "v${{ inputs.version }}" $files --target main --title "Ant Wars TV ${{ inputs.version }}" --notes-file NOTES.md $extra
           fi
         env:
           GH_TOKEN: ${{ github.token }}

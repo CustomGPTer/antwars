@@ -1,19 +1,19 @@
-<p align="center"><img src="screens/antwars-icon.svg" width="96" height="96" alt="Ant Wars icon"></p>
+<p align="center"><img src="screens/antwars-icon.svg" width="96" height="96" alt="Ant Wars TV icon"></p>
 
-<h1 align="center">Ant Wars</h1>
+<h1 align="center">Ant Wars TV</h1>
 
 <p align="center"><b>Turn-based battles on your TV, with everyone's phone as the controller.</b><br>A free Android TV app. No adverts, no tracking.</p>
 
-<p align="center"><a href="https://torusapps.com/antwars/"><b>Download Ant Wars APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/antwars/privacy/">Privacy policy</a></p>
+<p align="center"><a href="https://torusapps.com/antwars/"><b>Download Ant Wars TV APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/antwars/privacy/">Privacy policy</a></p>
 
-<p align="center"><img src="screens/antwars-1.webp" width="380" alt="A bazooka shot lands on the picnic"> <img src="screens/antwars-2.webp" width="380" alt="Ant Wars home screen with the join code"></p>
+<p align="center"><img src="screens/antwars-1.webp" width="380" alt="A bazooka shot lands on the picnic"> <img src="screens/antwars-2.webp" width="380" alt="Ant Wars TV home screen with the join code"></p>
 <p align="center"><img src="screens/antwars-3.webp" width="380" alt="A wasp strike on the sandcastle"> <img src="screens/antwars-4.webp" width="380" alt="King Croak, one of the eight bosses"></p>
 <p align="center"><img src="screens/antwars-5.webp" width="380" alt="The campaign map"> <img src="screens/antwars-6.webp" width="380" alt="All 66 weapons and tools"></p>
 <p align="center"><img src="screens/antwars-7.webp" width="380" alt="The phone as a controller"> <img src="screens/antwars-8.webp" width="380" alt="Drawing an island on a phone"></p>
 
-## About Ant Wars
+## About Ant Wars TV
 
-Ant Wars is a turn-based battle on your Android TV: teams of ants with bazookas, wasps and exploding teapots, on islands that blow to bits. Up to six teams take turns, each from their own phone: scan the code to walk, aim and hold Fire for power, with no app to install and iPhones too. There are 66 weapons, eight worlds, an 80-mission campaign with eight bosses, a new mission every day, four kinds of challenge, and you can draw your own islands. The TV remote and game controllers work as well, the computer fills in for anyone missing, and there are no adverts, no account and nothing to buy.
+Ant Wars TV is a turn-based battle on your Android TV: teams of ants with bazookas, wasps and exploding teapots, on islands that blow to bits. Up to six teams take turns, each from their own phone: scan the code to walk, aim and hold Fire for power, with no app to install and iPhones too. There are 66 weapons, eight worlds, an 80-mission campaign with eight bosses, a new mission every day, four kinds of challenge, and you can draw your own islands. The TV remote and game controllers work as well, the computer fills in for anyone missing, and there are no adverts, no account and nothing to buy.
 
 ### Battles for up to six teams
 
@@ -52,9 +52,9 @@ Ant Wars is a turn-based battle on your Android TV: teams of ants with bazookas,
 - **Choose while others play:** Pick your next weapon on your phone, so your turn is ready when it comes.
 - **Join in or drop out:** Scan the code half way through and take over one of the computer's teams. Press I'm away and the computer plays for you until you're back.
 - **No phone needed:** Every screen and game works with the TV remote and with Bluetooth game controllers.
-- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. Ant Wars follows your TV's language, or pick one in Settings. The pages on the phones change with it. The ants themselves always speak English.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. Ant Wars TV follows your TV's language, or pick one in Settings. The pages on the phones change with it. The ants themselves always speak English.
 
-## Download the Ant Wars APK
+## Download the Ant Wars TV APK
 
 - **Official download:** [torusapps.com/antwars](https://torusapps.com/antwars/), with the app's screens, release notes and privacy X-ray.
 - **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/antwars/releases).
@@ -73,6 +73,6 @@ Phones and the TV talk over your own Wi-Fi. Full details: [privacy policy](https
 
 ---
 
-Ant Wars is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
+Ant Wars TV is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
 
 If it's useful to you, you can [buy me a coffee](https://torusapps.com/coffee?from=github). Even one helps, and nothing is ever locked.
