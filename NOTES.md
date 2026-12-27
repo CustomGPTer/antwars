@@ -1,12 +1,21 @@
-Ant Wars 1.0.3: a faster, smoother picture that looks just the same.
+Ant Wars TV 1.0.4: a new name, and 15 faults put right.
 
-- The picture reaches the TV in about 40 pieces, where a six-team battle used to take nearly 200. Battles run faster, most of all with lots of teams.
-- Sky and scenery hidden behind something else are no longer painted.
-- On a slow TV the battle keeps its proper speed. It used to slow down along with the picture.
-- A TV that still can't keep up gets a softer picture sooner, and the game remembers how much it needed for next time.
-- On TVs that run their apps in 4K, the game draws in 1080p and the TV scales it up.
-- Explosions and replays give the TV much less to do.
+- Pausing, or pressing Home, while an island is being got ready now pauses the battle. It used to start and run on behind the pause screen.
+- Pressing Start several times quickly no longer leaves the game loading for ever.
+- Somebody who joins while an island is being got ready gets a team as soon as the battle begins. They used to be left out of it.
+- An update started from About stays on the screen when you come back from the TV's settings.
+- A controller switched off while the game was closed no longer counts as playing.
+- A phone that loses the Wi-Fi and comes straight back no longer lets go of what it's holding.
+- If the TV is too full to save a drawn island, the game says so. It used to say Saved.
+- When two people draw at once, the TV shows one drawing at a time.
+- Drawn islands move with their player to a new phone.
+- The daily mission's countdown keeps going while its page is open.
+- An update that doesn't fit says that the TV is full. It used to blame the internet.
+- The room's code is only given to phones that already have it.
+- Deep Freeze now stops Baron Slug's illness and Granny's web.
+- The game used to be called Ant Wars. The app, its address and its updates carry on as before.
+- Two smaller faults put right: the email button in About, and pictures far bigger than a selfie are turned away.
 
-Players, stars, awards, settings and drawn islands all stay when you update.
+It goes over the version you have, and keeps every player, star, award and drawn island. It asks for the same permissions as before.
 
-More: https://torusapps.com/antwars/
+For Android TV, Google TV and Fire TV with Android 8 or later. More at [torusapps.com/antwars](https://torusapps.com/antwars/).
